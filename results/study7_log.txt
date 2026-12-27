@@ -1,0 +1,119 @@
+21:17:57 [   0.4 min] device Tesla T4 amp True; variants ['late_cons', 'full_cons', 'full_plain']
+21:18:05 [   0.6 min] fake label index 0 ({0: 'artificial', 1: 'real'})
+21:18:55 [   1.4 min] validation split {'real': 614, 'fake': 636}; train 1063 / holdout 187
+21:20:07 [   2.6 min] baseline holdout: {"auc_orig": 0.8979405034324943, "auc_reshare": 0.8934782608695652, "thr": 0.0334, "bal_cal": 0.8180491990846682}
+21:20:07 [   2.6 min] late_cons: training 75642002 of 195206006 weights (39%); 66 steps/epoch
+21:20:13 [   2.7 min] late_cons ep 1 it 0/66 loss 1.0329 lr 1.94e-06
+21:20:53 [   3.4 min] late_cons ep 1 it 25/66 loss 1.3033 lr 2.61e-05
+21:21:33 [   4.0 min] late_cons ep 1 it 50/66 loss 0.5875 lr 2.98e-05
+21:22:17 [   4.8 min] late_cons epoch 1: {"epoch": 1, "loss": 0.895696687427434, "train_acc": 0.8229166666666666, "ho_auc_orig": 0.8963386727688787, "ho_auc_reshare": 0.8940503432494279, "ho_bal_cal": 0.816962242562929, "thr": 0.715, "minutes": 2.1591381351153056}
+21:22:26 [   4.9 min] late_cons ep 2 it 0/66 loss 0.6489 lr 2.93e-05
+21:23:12 [   5.7 min] late_cons ep 2 it 25/66 loss 0.4151 lr 2.80e-05
+21:23:50 [   6.3 min] late_cons ep 2 it 50/66 loss 0.5221 lr 2.61e-05
+21:24:28 [   6.9 min] late_cons epoch 2: {"epoch": 2, "loss": 0.5066511332988739, "train_acc": 0.828125, "ho_auc_orig": 0.902745995423341, "ho_auc_reshare": 0.901487414187643, "ho_bal_cal": 0.8256864988558352, "thr": 0.42, "minutes": 2.185717221101125}
+21:24:35 [   7.1 min] late_cons ep 3 it 0/66 loss 0.3638 lr 2.46e-05
+21:25:17 [   7.8 min] late_cons ep 3 it 25/66 loss 0.6154 lr 2.19e-05
+21:26:00 [   8.5 min] late_cons ep 3 it 50/66 loss 0.5263 lr 1.89e-05
+21:26:43 [   9.2 min] late_cons epoch 3: {"epoch": 3, "loss": 0.4981843919465036, "train_acc": 0.834280303030303, "ho_auc_orig": 0.9061784897025171, "ho_auc_reshare": 0.9084668192219679, "ho_bal_cal": 0.8365560640732266, "thr": 0.4256, "minutes": 2.2317485372225443}
+21:26:54 [   9.4 min] late_cons ep 4 it 0/66 loss 0.5582 lr 1.69e-05
+21:27:38 [  10.1 min] late_cons ep 4 it 25/66 loss 0.4275 lr 1.36e-05
+21:28:17 [  10.8 min] late_cons ep 4 it 50/66 loss 0.5003 lr 1.05e-05
+21:29:02 [  11.5 min] late_cons epoch 4: {"epoch": 4, "loss": 0.4936285903959563, "train_acc": 0.8295454545454546, "ho_auc_orig": 0.9083524027459954, "ho_auc_reshare": 0.9123569794050344, "ho_bal_cal": 0.8365560640732266, "thr": 0.4686, "minutes": 2.31470871369044}
+21:29:08 [  11.6 min] late_cons ep 5 it 0/66 loss 0.3599 lr 8.57e-06
+21:29:52 [  12.3 min] late_cons ep 5 it 25/66 loss 0.4484 lr 5.82e-06
+21:30:33 [  13.0 min] late_cons ep 5 it 50/66 loss 0.5048 lr 3.50e-06
+21:31:09 [  13.6 min] late_cons epoch 5: {"epoch": 5, "loss": 0.48500906111616077, "train_acc": 0.8309659090909091, "ho_auc_orig": 0.9084668192219679, "ho_auc_reshare": 0.9135011441647597, "ho_bal_cal": 0.8365560640732266, "thr": 0.4714, "minutes": 2.1146280407905578}
+21:31:16 [  13.7 min] late_cons ep 6 it 0/66 loss 0.5313 lr 2.29e-06
+21:31:59 [  14.5 min] late_cons ep 6 it 25/66 loss 0.5915 lr 8.80e-07
+21:32:36 [  15.1 min] late_cons ep 6 it 50/66 loss 0.4138 lr 1.25e-07
+21:33:19 [  15.8 min] late_cons epoch 6: {"epoch": 6, "loss": 0.4880483344648824, "train_acc": 0.834280303030303, "ho_auc_orig": 0.9088100686498856, "ho_auc_reshare": 0.9139588100686499, "ho_bal_cal": 0.8365560640732266, "thr": 0.4714, "minutes": 2.161913291613261}
+21:33:37 [  16.1 min] full_cons: training 195206006 of 195206006 weights (100%); 66 steps/epoch
+21:33:42 [  16.2 min] full_cons ep 1 it 0/132 loss 1.1181 lr 3.85e-07
+21:34:09 [  16.6 min] full_cons ep 1 it 25/132 loss 1.8437 lr 5.38e-06
+21:34:35 [  17.1 min] full_cons ep 1 it 50/132 loss 1.5646 lr 1.00e-05
+21:35:00 [  17.5 min] full_cons ep 1 it 75/132 loss 0.2073 lr 9.96e-06
+21:35:28 [  17.9 min] full_cons ep 1 it 100/132 loss 0.6679 lr 9.85e-06
+21:35:53 [  18.4 min] full_cons ep 1 it 125/132 loss 0.6493 lr 9.64e-06
+21:36:16 [  18.7 min] full_cons epoch 1: {"epoch": 1, "loss": 0.9854559908536348, "train_acc": 0.818655303030303, "ho_auc_orig": 0.9139588100686499, "ho_auc_reshare": 0.9080091533180779, "ho_bal_cal": 0.8431064073226544, "thr": 0.8151, "minutes": 2.6494863430658975}
+21:36:20 [  18.8 min] full_cons ep 2 it 0/132 loss 0.5075 lr 9.58e-06
+21:36:46 [  19.2 min] full_cons ep 2 it 25/132 loss 0.4248 lr 9.27e-06
+21:37:11 [  19.7 min] full_cons ep 2 it 50/132 loss 0.5801 lr 8.91e-06
+21:37:39 [  20.1 min] full_cons ep 2 it 75/132 loss 0.4845 lr 8.46e-06
+21:38:04 [  20.5 min] full_cons ep 2 it 100/132 loss 0.8012 lr 7.99e-06
+21:38:30 [  21.0 min] full_cons ep 2 it 125/132 loss 0.7600 lr 7.43e-06
+21:38:54 [  21.4 min] full_cons epoch 2: {"epoch": 2, "loss": 0.466947850855914, "train_acc": 0.8641098484848485, "ho_auc_orig": 0.9473684210526315, "ho_auc_reshare": 0.9366132723112128, "ho_bal_cal": 0.8700228832951945, "thr": 0.7075, "minutes": 2.609383587042491}
+21:38:59 [  21.5 min] full_cons ep 3 it 0/132 loss 0.3766 lr 7.29e-06
+21:39:24 [  21.9 min] full_cons ep 3 it 25/132 loss 0.4627 lr 6.67e-06
+21:39:50 [  22.3 min] full_cons ep 3 it 50/132 loss 0.2534 lr 6.08e-06
+21:40:15 [  22.7 min] full_cons ep 3 it 75/132 loss 0.2006 lr 5.41e-06
+21:40:40 [  23.1 min] full_cons ep 3 it 100/132 loss 0.1987 lr 4.79e-06
+21:41:05 [  23.6 min] full_cons ep 3 it 125/132 loss 0.3629 lr 4.13e-06
+21:41:28 [  23.9 min] full_cons epoch 3: {"epoch": 3, "loss": 0.3991934593879815, "train_acc": 0.8858901515151515, "ho_auc_orig": 0.9532036613272311, "ho_auc_reshare": 0.9477116704805492, "ho_bal_cal": 0.872225400457666, "thr": 0.6988, "minutes": 2.5645941138267516}
+21:41:36 [  24.1 min] full_cons ep 4 it 0/132 loss 0.2418 lr 3.97e-06
+21:42:01 [  24.5 min] full_cons ep 4 it 25/132 loss 0.3613 lr 3.33e-06
+21:42:26 [  24.9 min] full_cons ep 4 it 50/132 loss 0.2045 lr 2.76e-06
+21:42:51 [  25.3 min] full_cons ep 4 it 75/132 loss 0.2147 lr 2.18e-06
+21:43:18 [  25.8 min] full_cons ep 4 it 100/132 loss 0.2711 lr 1.69e-06
+21:43:43 [  26.2 min] full_cons ep 4 it 125/132 loss 0.3008 lr 1.22e-06
+21:44:06 [  26.6 min] full_cons epoch 4: {"epoch": 4, "loss": 0.3722025319708116, "train_acc": 0.9024621212121212, "ho_auc_orig": 0.9564073226544623, "ho_auc_reshare": 0.9501144164759725, "ho_bal_cal": 0.8857265446224256, "thr": 0.7245, "minutes": 2.6302911957105}
+21:44:09 [  26.6 min] full_cons ep 5 it 0/132 loss 0.4982 lr 1.12e-06
+21:44:37 [  27.1 min] full_cons ep 5 it 25/132 loss 0.2815 lr 7.31e-07
+21:45:05 [  27.6 min] full_cons ep 5 it 50/132 loss 0.4610 lr 4.42e-07
+21:45:31 [  28.0 min] full_cons ep 5 it 75/132 loss 0.2079 lr 2.08e-07
+21:45:56 [  28.4 min] full_cons ep 5 it 100/132 loss 0.3369 lr 6.82e-08
+21:46:21 [  28.8 min] full_cons ep 5 it 125/132 loss 0.3140 lr 2.40e-09
+21:46:44 [  29.2 min] full_cons epoch 5: {"epoch": 5, "loss": 0.3481536202810027, "train_acc": 0.9195075757575758, "ho_auc_orig": 0.9575514874141876, "ho_auc_reshare": 0.9513729977116705, "ho_bal_cal": 0.8884439359267735, "thr": 0.7194, "minutes": 2.6245699961980185}
+21:47:03 [  29.5 min] full_plain: training 195206006 of 195206006 weights (100%); 66 steps/epoch
+21:47:08 [  29.6 min] full_plain ep 1 it 0/132 loss 2.0146 lr 3.85e-07
+21:47:34 [  30.0 min] full_plain ep 1 it 25/132 loss 1.3081 lr 5.38e-06
+21:48:00 [  30.5 min] full_plain ep 1 it 50/132 loss 2.0255 lr 1.00e-05
+21:48:27 [  30.9 min] full_plain ep 1 it 75/132 loss 0.9003 lr 9.96e-06
+21:48:52 [  31.3 min] full_plain ep 1 it 100/132 loss 0.3111 lr 9.85e-06
+21:49:17 [  31.8 min] full_plain ep 1 it 125/132 loss 0.4399 lr 9.64e-06
+21:49:40 [  32.1 min] full_plain epoch 1: {"epoch": 1, "loss": 0.7010650594126094, "train_acc": 0.8257575757575758, "ho_auc_orig": 0.9229977116704805, "ho_auc_reshare": 0.9128146453089245, "ho_bal_cal": 0.8458237986270023, "thr": 0.7506, "minutes": 2.628765829404195}
+21:49:47 [  32.3 min] full_plain ep 2 it 0/132 loss 0.1427 lr 9.58e-06
+21:50:15 [  32.7 min] full_plain ep 2 it 25/132 loss 0.2319 lr 9.27e-06
+21:50:40 [  33.1 min] full_plain ep 2 it 50/132 loss 0.4803 lr 8.91e-06
+21:51:05 [  33.6 min] full_plain ep 2 it 75/132 loss 0.3130 lr 8.46e-06
+21:51:31 [  34.0 min] full_plain ep 2 it 100/132 loss 0.3415 lr 7.99e-06
+21:51:56 [  34.4 min] full_plain ep 2 it 125/132 loss 0.3464 lr 7.43e-06
+21:52:19 [  34.8 min] full_plain epoch 2: {"epoch": 2, "loss": 0.3587339553191806, "train_acc": 0.8830492424242424, "ho_auc_orig": 0.9526315789473684, "ho_auc_reshare": 0.934096109839817, "ho_bal_cal": 0.8827517162471397, "thr": 0.3522, "minutes": 2.632861828804016}
+21:52:23 [  34.9 min] full_plain ep 3 it 0/132 loss 0.4642 lr 7.29e-06
+21:52:50 [  35.3 min] full_plain ep 3 it 25/132 loss 0.2784 lr 6.67e-06
+21:53:17 [  35.8 min] full_plain ep 3 it 50/132 loss 0.1772 lr 6.08e-06
+21:53:42 [  36.2 min] full_plain ep 3 it 75/132 loss 0.2568 lr 5.41e-06
+21:54:07 [  36.6 min] full_plain ep 3 it 100/132 loss 0.3559 lr 4.79e-06
+21:54:32 [  37.0 min] full_plain ep 3 it 125/132 loss 0.3064 lr 4.13e-06
+21:54:56 [  37.4 min] full_plain epoch 3: {"epoch": 3, "loss": 0.30490147457881406, "train_acc": 0.9067234848484849, "ho_auc_orig": 0.9519450800915332, "ho_auc_reshare": 0.9471395881006865, "ho_bal_cal": 0.8778318077803204, "thr": 0.8269, "minutes": 2.5988457918167116}
+21:54:59 [  37.5 min] full_plain ep 4 it 0/132 loss 0.4591 lr 3.97e-06
+21:55:27 [  37.9 min] full_plain ep 4 it 25/132 loss 0.4008 lr 3.33e-06
+21:55:52 [  38.3 min] full_plain ep 4 it 50/132 loss 0.1470 lr 2.76e-06
+21:56:17 [  38.8 min] full_plain ep 4 it 75/132 loss 0.2380 lr 2.18e-06
+21:56:42 [  39.2 min] full_plain ep 4 it 100/132 loss 0.5878 lr 1.69e-06
+21:57:09 [  39.6 min] full_plain ep 4 it 125/132 loss 0.1596 lr 1.22e-06
+21:57:33 [  40.0 min] full_plain epoch 4: {"epoch": 4, "loss": 0.2733043318219257, "train_acc": 0.9237689393939394, "ho_auc_orig": 0.9561784897025172, "ho_auc_reshare": 0.9491990846681923, "ho_bal_cal": 0.8830091533180777, "thr": 0.7463, "minutes": 2.6108615040779113}
+21:57:36 [  40.1 min] full_plain ep 5 it 0/132 loss 0.1617 lr 1.12e-06
+21:58:04 [  40.5 min] full_plain ep 5 it 25/132 loss 0.1799 lr 7.31e-07
+21:58:29 [  41.0 min] full_plain ep 5 it 50/132 loss 0.1738 lr 4.42e-07
+21:58:54 [  41.4 min] full_plain ep 5 it 75/132 loss 0.2690 lr 2.08e-07
+21:59:19 [  41.8 min] full_plain ep 5 it 100/132 loss 0.2754 lr 6.82e-08
+21:59:44 [  42.2 min] full_plain ep 5 it 125/132 loss 0.1602 lr 2.40e-09
+22:00:08 [  42.6 min] full_plain epoch 5: {"epoch": 5, "loss": 0.24169777717554208, "train_acc": 0.9408143939393939, "ho_auc_orig": 0.9566361556064074, "ho_auc_reshare": 0.95, "ho_bal_cal": 0.8830091533180777, "thr": 0.7735, "minutes": 2.5726653854052226}
+22:00:27 [  42.9 min] saved 473 tensors of full_cons
+22:00:48 [  43.3 min] test500 16/500 (0.3 min, eta 10.3 min)
+22:04:46 [  47.2 min] test500 176/500 (4.3 min, eta 7.9 min)
+22:08:47 [  51.3 min] test500 336/500 (8.3 min, eta 4.1 min)
+22:12:35 [  55.1 min] test500 496/500 (12.1 min, eta 0.1 min)
+22:13:11 [  55.7 min] reddit 16/1250 (0.1 min, eta 9.0 min)
+22:14:25 [  56.9 min] reddit 176/1250 (1.4 min, eta 8.2 min)
+22:15:37 [  58.1 min] reddit 336/1250 (2.6 min, eta 6.9 min)
+22:16:51 [  59.3 min] reddit 496/1250 (3.8 min, eta 5.8 min)
+22:18:04 [  60.5 min] reddit 656/1250 (5.0 min, eta 4.5 min)
+22:19:16 [  61.7 min] reddit 816/1250 (6.2 min, eta 3.3 min)
+22:20:28 [  62.9 min] reddit 976/1250 (7.4 min, eta 2.1 min)
+22:21:39 [  64.1 min] reddit 1136/1250 (8.6 min, eta 0.9 min)
+22:23:20 [  65.8 min] xray 16/600 (0.1 min, eta 3.9 min)
+22:24:26 [  66.9 min] xray 176/600 (1.2 min, eta 2.9 min)
+22:25:28 [  67.9 min] xray 336/600 (2.2 min, eta 1.8 min)
+22:26:29 [  69.0 min] xray 496/600 (3.3 min, eta 0.7 min)
+22:27:17 [  69.8 min] ALL DONE in 69.8 min
