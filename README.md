@@ -13,6 +13,8 @@ Author: Aneela Pervez · ORCID [0009-0000-3914-5326](https://orcid.org/0009-0000
 | Same detector: fakes from 2026 vs pre-2024 generators (original files) | 65% vs 93% |
 | Reshared images: fakes caught with a threshold calibrated on held-out data | 56.7% → 64.3% (real images still 98.5% correct) |
 | Best balanced accuracy on synthetic vs real chest X-rays (natural-photo detectors, no retraining) | 66% |
+| Study 7: AUC of the SwinV2 detector before → after compression-aware fine-tuning (three reshares; real Reddit posts) | 0.897 → 0.931; 0.897 → 0.936 |
+| Study 7: fakes caught after three reshares when 99% of real images pass (released vs fine-tuned) | 64% vs 56% (difference not significant) |
 
 Brackets are 95% bootstrap intervals. See `results/` for every table.
 
@@ -20,7 +22,7 @@ Brackets are 95% bootstrap intervals. See `results/` for every table.
 
 | Folder | Contents |
 |---|---|
-| `code/` | One script per study (`nb1`–`nb7`), plus `make_figs.py` for the charts |
+| `code/` | One script per study (`nb1`–`nb7`), `make_figs.py` for the charts and `s7_fixed_false_alarm.py` for the study 7 fixed false-alarm analysis |
 | `results/` | The summary table each study produced |
 | `predictions/` | Per-image detector scores (no images, no prompts): dataset index, label, generator, release date and one score per detector and condition |
 | `figures/` | Charts used in the paper |
@@ -33,7 +35,7 @@ Brackets are 95% bootstrap intervals. See `results/` for every table.
 4. and 4b. Medical transfer: real vs synthetic chest X-rays, with a linear-probe check for source shortcuts.
 5. Low-cost fixes: threshold calibration, test-time recompression, a small head on frozen features.
 6. Occlusion evidence maps before and after resharing.
-7. Compression-aware fine-tuning of the SwinV2 detector (consistency loss), tested on the 500-image set, on in-the-wild Reddit images and on chest X-rays.
+7. Compression-aware fine-tuning of the SwinV2 detector (consistency loss), tested on the 500-image set, on in-the-wild Reddit images and on chest X-rays. AUC rose on every everyday-image set, but fakes caught at a fixed false-alarm rate did not.
 
 ## Reproduce
 
