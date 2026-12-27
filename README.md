@@ -55,7 +55,7 @@ No images from any dataset are redistributed here.
 
 ## AI assistance
 
-An AI assistant (Claude, Anthropic) helped plan the experiments, write and run the analysis code, and draft and edit the text. The author defined the research questions, approved each experiment and takes full responsibility for the content.
+An AI assistant (Claude, Anthropic) helped write and run the analysis code and draft and edit the text. The author defined the research questions, approved each experiment and takes full responsibility for the content.
 
 ## Citation
 
