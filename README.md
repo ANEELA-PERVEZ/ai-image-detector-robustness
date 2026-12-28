@@ -2,7 +2,7 @@
 
 Code, per-image predictions and figures for a study of public, pretrained AI-image detectors on recent (2024–2026) generators, on images recompressed the way messaging apps and social networks do, and on synthetic chest X-rays.
 
-Author: Aneela Pervez · ORCID [0009-0000-3914-5326](https://orcid.org/0009-0000-3914-5326)
+Author: Aneela Pervez · ORCID [0009-0000-3914-5336](https://orcid.org/0009-0000-3914-5336)
 
 ## Main results
 
@@ -61,7 +61,7 @@ An AI assistant (Claude, Anthropic) helped write and run the analysis code and d
 
 ## Citation
 
-Pervez, A. (2026). Do public AI-image detectors survive social media? Preprint (DOI to be added).
+Pervez, A. (2026). Do Public AI-Image Detectors Still Work After Images Are Shared? A Study of Compression, New Generators and Chest X-rays. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25705134
 
 Related work by the author: Pervez, A. (2026). A Modular Heuristic Framework for Multimodal Synthetic Media Analysis. Zenodo (v2). https://doi.org/10.5281/zenodo.21841250
 
